@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Política de Privacidad — Registro Corporal / Weight Registry</title>
+  <style>
+    :root {
+      --bg: #f6f8f5;
+      --surface: #ffffff;
+      --surface-soft: #eaf1e6;
+      --text: #1c2c24;
+      --muted: #53665a;
+      --accent: #46735c;
+      --border: #dce5dc;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111b16;
+        --surface: #18251e;
+        --surface-soft: #22352b;
+        --text: #eff6ee;
+        --muted: #c0d0c5;
+        --accent: #afd2b5;
+        --border: #2a3e33;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 1.5rem;
+    }
+
+    .lang-nav {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .lang-nav a {
+      display: inline-block;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .lang-nav a:hover {
+      border-color: var(--accent);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .summary {
+      background: var(--surface-soft);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin: 1.25rem 0 1.75rem;
+    }
+
+    .summary p {
+      margin: 0;
+    }
+
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+
+    h2 {
+      margin: 1.75rem 0 0.6rem;
+      font-size: 1.15rem;
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0 0 0.9rem;
+    }
+
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 1.35rem;
+      }
+
+      h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <nav class="lang-nav" aria-label="Idioma / Language">
+        <a href="#es">Español</a>
+        <a href="#en">English</a>
+      </nav>
+    </header>
+
+    <article id="es" lang="es" class="card">
+      <h1>Política de Privacidad — Registro Corporal</h1>
+      <p class="meta">
+        Aplicación: Registro Corporal / Weight Registry (<code>com.lucaspujia.weight_registry</code>)<br>
+        Última actualización: 29 de diciembre de 2026
+      </p>
+
+      <div class="summary">
+        <p>
+          <strong>En resumen:</strong> Registro Corporal funciona completamente sin conexión.
+          Todos los datos que ingresás se guardan únicamente en tu dispositivo.
+          No recopilamos, transmitimos, vendemos ni compartimos datos personales con terceros,
+          ni incluimos anuncios, cuentas obligatorias o analítica.
+        </p>
+      </div>
+
+      <h2>1. Información que guardás en la aplicación</h2>
+      <p>
+        La aplicación almacena localmente en tu dispositivo únicamente la información que vos decidís registrar:
+      </p>
+      <ul>
+        <li>Registros diarios de peso corporal, fechas y notas breves opcionales.</li>
+        <li>Altura opcional (para calcular el IMC de forma informativa) y objetivo de peso opcional con fecha meta.</li>
+        <li>Preferencias de uso de la aplicación: idioma, unidad de medida (kg/lb, cm/ft-in), tema visual, configuración de recordatorios y frecuencia de copias de seguridad locales.</li>
+      </ul>
+
+      <h2>2. Recopilación y uso compartido de datos</h2>
+      <p>
+        Registro Corporal <strong>no recopila ni envía datos</strong> a servidores propios ni de terceros.
+      </p>
+      <ul>
+        <li>No requiere registro ni inicio de sesión.</li>
+        <li>No utiliza SDKs de publicidad, rastreo ni telemetría.</li>
+        <li>No comparte tu información de peso o salud con ninguna entidad externa.</li>
+      </ul>
+
+      <h2>3. Almacenamiento, copias de seguridad y exportación</h2>
+      <ul>
+        <li>Tus registros se guardan en una base de datos local dentro del almacenamiento privado de la aplicación en Android.</li>
+        <li>La copia de seguridad automática en la nube de Android (Android Auto Backup) está desactivada para que tus datos no salgan del dispositivo sin tu acción explícita.</li>
+        <li>Si activás las copias de seguridad locales automáticas o manuales, la app conserva hasta 10 archivos JSON recientes dentro de su almacenamiento privado. Estos archivos se eliminan al desinstalar la aplicación.</li>
+        <li>Cuando usás <strong>Exportar archivo de backup</strong>, elegís manualmente dónde guardar un archivo JSON en tu dispositivo mediante el selector del sistema de Android. Ese archivo exportado no incluye cifrado adicional y queda bajo tu responsabilidad y control.</li>
+      </ul>
+
+      <h2>4. Permisos del dispositivo</h2>
+      <p>
+        La aplicación solicita permisos únicamente para funciones opcionales que activás de forma explícita:
+      </p>
+      <ul>
+        <li><strong>Notificaciones y alarmas exactas:</strong> se solicitan solo si activás los recordatorios diarios, para avisarte a la hora elegida y permitirte registrar tu peso directamente desde la notificación.</li>
+        <li><strong>Inicio del dispositivo (Boot completed):</strong> se utiliza únicamente para reprogramar los recordatorios locales si los tenés activados tras reiniciar el teléfono.</li>
+        <li><strong>Sin acceso amplio al almacenamiento:</strong> la exportación e importación usan el selector nativo de archivos de Android.</li>
+      </ul>
+      <p>
+        Aunque el manifiesto técnico de la app pueda declarar acceso a red por compatibilidad con componentes internos, esta versión funciona de forma local y no transmite tus datos personales por Internet.
+      </p>
+
+      <h2>5. Control y eliminación de tus datos</h2>
+      <p>
+        Tenés control total sobre tu información en todo momento:
+      </p>
+      <ul>
+        <li>Podés editar o eliminar registros individuales, altura y objetivos desde la propia aplicación.</li>
+        <li>Podés borrar todos los datos locales y copias internas eliminando los datos de la aplicación en los ajustes de Android o desinstalándola.</li>
+        <li>Si exportaste copias manuales en formato JSON, podés eliminarlas directamente desde la ubicación donde las guardaste.</li>
+      </ul>
+
+      <h2>6. Carácter informativo (salud y bienestar)</h2>
+      <p>
+        Registro Corporal es una herramienta personal de seguimiento de peso.
+        Los valores mostrados —incluidos promedios, tendencias, proyecciones de objetivo e IMC—
+        tienen fines exclusivamente informativos y no constituyen asesoramiento médico,
+        diagnóstico clínico ni reemplazan la consulta con un profesional de la salud.
+      </p>
+
+      <h2>7. Privacidad de menores</h2>
+      <p>
+        La aplicación no está dirigida a menores de 13 años y no recopila información personal de ningún usuario.
+      </p>
+
+      <h2>8. Cambios en esta política</h2>
+      <p>
+        Si en futuras versiones se incorporan funciones opcionales que modifiquen el tratamiento de datos
+        (por ejemplo, sincronización opcional en la nube), actualizaremos esta política y su fecha de vigencia antes de habilitarlas.
+      </p>
+
+      <h2>9. Contacto</h2>
+      <p>
+        Si tenés dudas o consultas sobre esta política de privacidad, podés escribir a:<br>
+        <strong>Lucas Pujia</strong> — <a href="mailto:lucas.pujia@gmail.com">lucas.pujia@gmail.com</a>
+      </p>
+    </article>
+
+    <article id="en" lang="en" class="card">
+      <h1>Privacy Policy — Weight Registry</h1>
+      <p class="meta">
+        App: Weight Registry / Registro Corporal (<code>com.lucaspujia.weight_registry</code>)<br>
+        Last updated: December 29, 2026
+      </p>
+
+      <div class="summary">
+        <p>
+          <strong>In short:</strong> Weight Registry works completely offline.
+          All data you enter is stored exclusively on your device.
+          We do not collect, transmit, sell, or share personal data with third parties,
+          and the app contains no ads, required accounts, or analytics.
+        </p>
+      </div>
+
+      <h2>1. Information You Store in the App</h2>
+      <p>
+        The app stores locally on your device only the information you choose to enter:
+      </p>
+      <ul>
+        <li>Daily body weight entries, dates, and optional short notes.</li>
+        <li>Optional height (used to calculate informational BMI) and an optional weight goal with target date.</li>
+        <li>App preferences: language, measurement units (kg/lb, cm/ft-in), visual theme, reminder schedule, and local backup frequency.</li>
+      </ul>
+
+      <h2>2. Data Collection and Sharing</h2>
+      <p>
+        Weight Registry <strong>does not collect or transmit data</strong> to developer servers or third parties.
+      </p>
+      <ul>
+        <li>No account creation or sign-in is required.</li>
+        <li>No advertising, tracking, or telemetry SDKs are used.</li>
+        <li>Your weight and wellness data is never shared with external parties.</li>
+      </ul>
+
+      <h2>3. Storage, Backups, and Exports</h2>
+      <ul>
+        <li>Your entries are stored in a local database inside Android's private app storage.</li>
+        <li>Android Auto Backup is disabled so your data does not leave your device automatically.</li>
+        <li>If you enable local automatic or manual backups, the app keeps up to 10 recent JSON backup files in private app storage. These files are removed when you uninstall the app.</li>
+        <li>When you use <strong>Export backup file</strong>, you choose where to save a JSON file through Android's system file picker. Exported files have no additional encryption and remain under your control.</li>
+      </ul>
+
+      <h2>4. Device Permissions</h2>
+      <p>
+        Permissions are requested only for optional features you explicitly turn on:
+      </p>
+      <ul>
+        <li><strong>Notifications and exact alarms:</strong> requested only if you enable daily reminders, so the app can notify you at your chosen time and let you log your weight directly from the notification.</li>
+        <li><strong>Run at startup (Boot completed):</strong> used solely to reschedule your local reminders after a device restart when reminders are enabled.</li>
+        <li><strong>No broad storage access:</strong> backup export and import rely on Android's native system file picker.</li>
+      </ul>
+      <p>
+        Even if the technical app manifest declares network access for internal component compatibility, this version operates offline and does not send your personal data over the Internet.
+      </p>
+
+      <h2>5. Your Control and Data Deletion</h2>
+      <p>
+        You remain in full control of your data at all times:
+      </p>
+      <ul>
+        <li>You can edit or delete individual entries, height, and goals directly inside the app.</li>
+        <li>You can permanently delete all local data and internal backups by clearing app data in Android settings or uninstalling the app.</li>
+        <li>Any JSON files you manually exported can be deleted from the location where you saved them.</li>
+      </ul>
+
+      <h2>6. Informational Purpose (Health &amp; Fitness)</h2>
+      <p>
+        Weight Registry is a personal weight tracking tool.
+        Displayed figures —including averages, trends, goal projections, and BMI—
+        are for informational purposes only and do not constitute medical advice,
+        clinical diagnosis, or a substitute for professional healthcare.
+      </p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        The app is not directed to children under 13 and does not collect personal information from any user.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        If future versions introduce optional features that change how data is handled
+        (such as optional cloud backup), we will update this privacy policy and its effective date beforehand.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        If you have questions about this privacy policy, please contact:<br>
+        <strong>Lucas Pujia</strong> — <a href="mailto:lucas.pujia@gmail.com">lucas.pujia@gmail.com</a>
+      </p>
+    </article>
+
+    <footer>
+      Registro Corporal / Weight Registry
+    </footer>
+  </main>
+</body>
+</html>
